@@ -15,14 +15,14 @@ schedulingCards := w.Repeat(&card, now)
 # Show intervals for each rating
 
 ```golang
-againInterval := schedulingCards.Again.ScheduledDays
-hardInterval := schedulingCards.Hard.ScheduledDays
-goodInterval := schedulingCards.Good.ScheduledDays
-easyInterval := schedulingCards.Easy.ScheduledDays
+againInterval := schedulingCards[Again].Card.ScheduledDays
+hardInterval := schedulingCards[Hard].Card.ScheduledDays
+goodInterval := schedulingCards[Good].Card.ScheduledDays
+easyInterval := schedulingCards[Easy].Card.ScheduledDays
 ```
 
 # Update card after rating `Good`
 
 ```golang
-card = schedulingCards.Good
+card = schedulingCards[Good].Card
 ```
