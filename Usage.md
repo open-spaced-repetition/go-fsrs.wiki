@@ -9,7 +9,7 @@ card := NewCard()
 ```golang
 w := DefaultWeights()
 now := time.Now()
-schedulingCards := w.Repeat(&card, now)
+schedulingCards := w.Repeat(card, now)
 ```
 
 # Show intervals for each rating
